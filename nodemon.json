@@ -1,0 +1,7 @@
+{
+    "watch": ["src"],
+    "ext": "js,json",
+    "ignore": ["node_modules"],
+    "exec": "npm run deploy && node src/index.js",
+    "delay": "500"
+}

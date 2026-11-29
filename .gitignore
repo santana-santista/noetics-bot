@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+node_modules/
+database/*.sqlite-shm
+database/*.sqlite-wal
